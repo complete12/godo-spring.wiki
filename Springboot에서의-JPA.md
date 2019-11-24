@@ -4,8 +4,12 @@
 - Spring Data JPA : Spring에서 개발자에게 제공하는 JPA 구현 모듈 (예. Repository)
 
 참고 : https://suhwan.dev/2019/02/24/jpa-vs-hibernate-vs-spring-data-jpa/
-## @Entity 등 동일한 어노테이션
+## @Entity
 - javax.persistence.Entity
 - org.hibernate.annotations.Entity<br>
 javax.persistence.Entity 의 속성 + 비표준 hibernate의 몇 가지 추가 속성<br>
 -> 추가 기능은 hibernate의 AnnotationConfiguration을 직접 사용하거나 hibernate가 JPA 제공자 인 경우에만 작동.
+
+## 컬럼 타입 Timestamp
+https://heowc.tistory.com/56
+https://www.popit.kr/java-8-datetime-%EC%99%80-jpahiberante-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%EC%8A%A4%ED%94%84%EB%A7%81-%EB%B6%80%ED%8A%B8/
