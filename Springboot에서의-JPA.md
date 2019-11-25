@@ -16,3 +16,4 @@ javax.persistence.Entity 의 속성 + 비표준 hibernate의 몇 가지 추가 �
 
 ### Lombok
 - 의존성 (dependency) 명시 + IDE 설치 필요
+참고 : https://stackoverflow.com/questions/45461777/lombok-problems-with-eclipse-oxygen/45463023
