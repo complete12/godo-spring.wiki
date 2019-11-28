@@ -15,6 +15,14 @@ javax.persistence.Entity 의 속성 + 비표준 hibernate의 몇 가지 추가 �
 - https://www.popit.kr/java-8-datetime-%EC%99%80-jpahiberante-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%EC%8A%A4%ED%94%84%EB%A7%81-%EB%B6%80%ED%8A%B8/
 
 ### Lombok
-- 의존성 (dependency) 명시 + IDE 설치 필요
+#### 설치 시 주의사항 : 의존성 (dependency) 명시 + IDE 설치 필요
 
-참고 : https://stackoverflow.com/questions/45461777/lombok-problems-with-eclipse-oxygen/45463023
+참고(eclipse) : https://stackoverflow.com/questions/45461777/lombok-problems-with-eclipse-oxygen/45463023
+<br>
+참고(intelliJ) :  https://galid1.tistory.com/531 <br>https://ilovejinwon.tistory.com/49
+
+#### 개념
+
+참고 : https://cheese10yun.github.io/lombok/
+
+#### 사용방법
