@@ -5,6 +5,7 @@
 
 참고 : https://suhwan.dev/2019/02/24/jpa-vs-hibernate-vs-spring-data-jpa/
 ## @Entity
+- 
 - javax.persistence.Entity
 - org.hibernate.annotations.Entity<br>
 javax.persistence.Entity 의 속성 + 비표준 hibernate의 몇 가지 추가 속성<br>
@@ -25,4 +26,3 @@ javax.persistence.Entity 의 속성 + 비표준 hibernate의 몇 가지 추가 �
 
 참고 : https://cheese10yun.github.io/lombok/
 
-#### 사용방법
